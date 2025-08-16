@@ -1,0 +1,52 @@
+body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to right, #750D37, #210124);
+      text-align: center;
+      padding: 50px;
+    }
+
+    /* Typewriter Animation */
+    h1 {
+      font-size: 50px;
+      color: #D5E68D;
+      border-right: 3px solid black;
+      white-space: nowrap;
+      overflow: hidden;
+      width: 0;
+      margin: auto;
+      animation: typing 4s steps(20, end) forwards, blink 0.7s infinite;
+      transition: color 0.3s;
+    }
+    p {
+      font-size: 24px;
+      color: #89A1EF;
+      border-right: 3px solid black;
+      white-space: nowrap;
+      overflow: hidden;
+      width: 0;
+      margin: auto;
+      animation: typing 4s steps(20, end) forwards, blink 0.7s infinite;
+      transition: color 0.3s;
+    }
+
+    h1:hover {
+      color: #EF9CDA;
+    }
+
+    p:hover {
+      color: #FECEF1;
+    }
+
+    @keyframes typing {
+      from { width: 0 }
+      to { width: 100% }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    h6 {
+        color: #EE9480;
+    }
+
